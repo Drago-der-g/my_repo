@@ -1,6 +1,5 @@
 services:
-
   app:
-    build:
+    build: .
     container_name: wild
     command: python app.py
